@@ -4,7 +4,7 @@ import com.deploy.pertemuan11.model.dto.RegisterRequest;
 import com.deploy.pertemuan11.service.AuthService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;
-import org.springframework.ui.Model; // Catatan: Biasanya org.springframework.ui.Model
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
