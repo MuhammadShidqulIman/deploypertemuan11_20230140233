@@ -4,7 +4,6 @@ import com.deploy.pertemuan11.model.Profile;
 import com.deploy.pertemuan11.model.User;
 import com.deploy.pertemuan11.model.dto.RegisterRequest;
 import com.deploy.pertemuan11.repository.UserRepository;
-
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
